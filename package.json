@@ -1,0 +1,22 @@
+{
+  "name": "taskflow-api",
+  "version": "1.0.0",
+  "description": "TaskFlow - Görev ve Proje Yönetim Sistemi REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "taskflow",
+    "crud"
+  ],
+  "author": "Dilay Deveci",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
